@@ -14,7 +14,7 @@
 </div>
 <br>
 
-## 💙 Support My Work
+## 💙If you want to Support My Work
 
 If you find my work useful, you can support me through any of the platforms below. Your sponsorship helps me dedicate more time to maintaining repositories, building new tools, and writing clean open-source code!
 
